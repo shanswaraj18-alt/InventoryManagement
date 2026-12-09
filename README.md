@@ -20,7 +20,7 @@ A Java console-based application to manage products and track stock levels.
 ## How to Run
 
 Compile:
-javac -d out src/*.java
+javac -d out *.java
 
 Run:
 java -cp out Main
